@@ -1,0 +1,65 @@
+
+# Environment variables
+
+.env
+.env.*
+!.env.example
+
+
+# Python
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+
+# ChromaDB
+
+chroma/
+chromadb/
+.chroma/
+chroma_db/
+
+# Machine learning models
+
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+
+models/
+weights/
+
+
+# Logs
+
+*.log
+logs/
+
+
+# IDE / editors
+
+.vscode/
+.idea/
+
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+
+# Temporary files
+
+*.tmp
+*.temp
